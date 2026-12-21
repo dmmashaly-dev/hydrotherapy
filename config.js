@@ -1,1 +1,1 @@
-var API_URL = 'https://script.google.com/macros/s/XXXX/exec';
+var API_URL = 'رابطك هنا';
