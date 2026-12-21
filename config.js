@@ -1,2 +1,1 @@
-/* ضع هنا رابط الـ Web App من Apps Script (ينتهي بـ /exec) */
-var API_URL = '';
+var API_URL = 'https://script.google.com/macros/s/XXXX/exec';
